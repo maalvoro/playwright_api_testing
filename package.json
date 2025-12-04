@@ -1,0 +1,15 @@
+{
+  "name": "playwright_api_testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:api": "npx playwright test api-tests"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
